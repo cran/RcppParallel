@@ -1,6 +1,6 @@
-1426bd90e32d19ab34198d0c0d0f3b96 *DESCRIPTION
+ab2c56e777ccb36554dcec47a9d2cdfe *DESCRIPTION
 aeb102cea7ddbe68d158e524fadd3eba *NAMESPACE
-e9447442aeaef72446af67ff1574c06b *NEWS.md
+bf951350e5b1e689dbc8416a46f43cbb *NEWS.md
 4939bb891c20f17804b6d352c57c11d8 *R/RcppParallel-package.R
 3faadb852c03e51ab51aef9d05c196ef *R/aaa.R
 d58bbcbd4e371945d54d6ff4f346fd5a *R/flags.R
@@ -9,8 +9,8 @@ d58bbcbd4e371945d54d6ff4f346fd5a *R/flags.R
 a52fbb13d023a4e7734614c4698ae429 *R/platform.R
 1c06fa524c66c810adbab9efe26c060f *R/plugin.R
 148fc9eef5063068c75935b38c128805 *R/skeleton.R
-08fdb7257842baa816ffb9ac987ab66d *R/tbb-autodetected.R.in
-0fa3f6f781f9180e0906ad0232b1293c *R/tbb.R
+27fcc2adf1821ea170693e3d0d5b147f *R/tbb-autodetected.R.in
+0cf968dc65726994ed3c44a2e03661c1 *R/tbb.R
 71a4932c53b6dc35911796f469ccd1cf *R/test.R
 cc2e4b1530b1858542d9e8f37c02c33d *R/utils.R
 e36ca13cc5ce075eb7bbd0179d11c3c4 *R/zzz.R
@@ -47,7 +47,7 @@ b76476e5f3ffbfeacd3af9487502fe95 *man/flags.Rd
 f839127035137fe0dedbd75ec1373045 *man/isProcessForkedChild.Rd
 198117b96fc23ea6a6a1c5a81c7c9a5b *man/setThreadOptions.Rd
 b350d5e8cdc06cef519240e85f81b78f *man/tbbLibraryPath.Rd
-59d9239b52eb25fb0688fc5012cd9665 *src/Makevars.in
+dcb6e4459963ea69affb0e651de0c66c *src/Makevars.in
 bbf82f87be36bf0d3fe7aa8aceba3a26 *src/init.cpp
 dbfec20dc919e4be20586941e1d3ce46 *src/install.libs.R
 9c48669d14f38146b870211c0735b2e7 *src/options.cpp
@@ -105,7 +105,7 @@ a7035c6557b5875c21c0fdcdffa2bd29 *src/tbb/include/oneapi/tbb/collaborative_call_
 7066a327917452a01ef86dc6e13b4c4f *src/tbb/include/oneapi/tbb/concurrent_lru_cache.h
 098094d861541fcf1ad50eaf0971eb40 *src/tbb/include/oneapi/tbb/concurrent_map.h
 ab5a5fbd07337881baa2d0e22ab662c7 *src/tbb/include/oneapi/tbb/concurrent_priority_queue.h
-8a3b42f28676d0b53fa10cd73a3df9f6 *src/tbb/include/oneapi/tbb/concurrent_queue.h
+38a760cbe0b7582b96c56ea5d0867d34 *src/tbb/include/oneapi/tbb/concurrent_queue.h
 2aafb038e7d1589ce77c3149784b18de *src/tbb/include/oneapi/tbb/concurrent_set.h
 4d96073f34d85bcde74359057467c5e8 *src/tbb/include/oneapi/tbb/concurrent_unordered_map.h
 00b2bd090f785596ff77f5f5ea99cf1c *src/tbb/include/oneapi/tbb/concurrent_unordered_set.h
@@ -377,6 +377,7 @@ adfb914217f39d1d62bcbcecb817f848 *src/tbb/src/tbbmalloc_proxy/proxy.cpp
 b24b6ef63fbbf26a2b427fefa3cd444f *src/tbb/src/tbbmalloc_proxy/tbbmalloc_proxy.rc
 8b61175264d0aad1910ca37e0bb96140 *src/tbb/third-party-programs.txt
 e60b171e53e2fe180d4bb0fa81a884e5 *tests/test-arch-system-file.R
+51bfa4b068ca2c5185b38eecf6de40aa *tests/test-cxx-flags.R
 9de2ee6b22321d5f343406d349f12bb7 *tests/test-distance.R
 43cb826e09776939ef37fa73cb74d204 *tests/test-downstream-load.R
 c471d2a004853cf248fac8a2f4317358 *tests/test-fork.R
@@ -390,4 +391,4 @@ cf9b3e98667ebb22e48c6e52d14a24f1 *tests/test-tbb-library-path.R
 d4b9365b9aadffe9a37d128c100b010d *tests/test-truefalse-macros.R
 447c8872e235f31a7428d4b6aa724a0e *tools/config.R
 eb707c47729803f91d96f2f864caffb7 *tools/config/cleanup.R
-6a78187b0a0bcc38298cca080239af48 *tools/config/configure.R
+34dc22573149f1b951390e65d5a18518 *tools/config/configure.R
