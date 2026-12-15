@@ -1,6 +1,6 @@
-ab2c56e777ccb36554dcec47a9d2cdfe *DESCRIPTION
+08c91c7d2649813cf6bf5cd91033fa82 *DESCRIPTION
 aeb102cea7ddbe68d158e524fadd3eba *NAMESPACE
-bf951350e5b1e689dbc8416a46f43cbb *NEWS.md
+e36c1d4c1f8026dff60c129cd9527ce7 *NEWS.md
 4939bb891c20f17804b6d352c57c11d8 *R/RcppParallel-package.R
 3faadb852c03e51ab51aef9d05c196ef *R/aaa.R
 d58bbcbd4e371945d54d6ff4f346fd5a *R/flags.R
@@ -26,7 +26,7 @@ bdd2f294b6f0cbd436617eb4df15401e *inst/include/RcppParallel/RMatrix.h
 7b0de08055d8aa0b21de7a1260083041 *inst/include/RcppParallel/RVector.h
 0973e917864aed30d83e5c33f9b240c0 *inst/include/RcppParallel/TBB.h
 804a6a70a3eefef66c5700bd0fbbfe9b *inst/include/RcppParallel/Timer.h
-8a02a105057ddfd80fd9e3916d4d96dc *inst/include/RcppParallel/TinyThread.h
+5ad7b6043488a774137df475a5abf41d *inst/include/RcppParallel/TinyThread.h
 36a8c5ad8e670d6c23f41c480b437b56 *inst/include/tthread/fast_mutex.h
 207a354ffe1f2ac1f97c42cca5bc85bd *inst/include/tthread/tinythread.h
 9d61a54db6779348e55e3725a8782ea4 *inst/include/tthread/tinythread.inl
@@ -41,6 +41,7 @@ c7e35f89b0b1ffb309920b6596b13d62 *inst/tests/cpp/distance.cpp
 4b3d18c6434a56a2d10bfecab502d65c *inst/tests/cpp/sum.cpp
 8ec8d03260257d2fffb8e39442ebe66b *inst/tests/cpp/transform.cpp
 9e593ebe7ef4648979324b969ef5af9e *inst/tests/cpp/truefalse_macros.cpp
+af379419bd6d95280ffb1d835aa7aaa6 *inst/tests/cpp/x87_control_word.cpp
 1dc4f6f837288f3ce744e47c1c2771dc *man/RcppParallel-package.Rd
 c9898639195af880de82891fa2712b00 *man/RcppParallel.package.skeleton.Rd
 b76476e5f3ffbfeacd3af9487502fe95 *man/flags.Rd
@@ -136,7 +137,7 @@ ecddd5a2c25494e052134cf15b6a67ff *src/tbb/include/oneapi/tbb/detail/_flow_graph_
 0378418433f5a6c1e4553d54d5d0d6b7 *src/tbb/include/oneapi/tbb/detail/_flow_graph_types_impl.h
 0514276f81d84ce8c28a2df24121375d *src/tbb/include/oneapi/tbb/detail/_hash_compare.h
 26439d7d52c3bc7a47863c7c8019227b *src/tbb/include/oneapi/tbb/detail/_intrusive_list_node.h
-d4150451757c01a8bef260b8c26b31e8 *src/tbb/include/oneapi/tbb/detail/_machine.h
+45b0d1092cddcc2788dc49f2db9d829f *src/tbb/include/oneapi/tbb/detail/_machine.h
 5b89c6955a1ac35d8c18e134f6e929f8 *src/tbb/include/oneapi/tbb/detail/_mutex_common.h
 264f17734e9a6e49f22d755726b5db05 *src/tbb/include/oneapi/tbb/detail/_namespace_injection.h
 2722b38af8701711378f4e014015cd14 *src/tbb/include/oneapi/tbb/detail/_node_handle.h
@@ -389,6 +390,7 @@ c471d2a004853cf248fac8a2f4317358 *tests/test-fork.R
 cf9b3e98667ebb22e48c6e52d14a24f1 *tests/test-tbb-library-path.R
 29dbdad76e8fb1d61bc50f344b2aeb74 *tests/test-transform.R
 d4b9365b9aadffe9a37d128c100b010d *tests/test-truefalse-macros.R
+7f00f6dc9443281ed7ea9e1a36f7afe3 *tests/test-x87-control-word.R
 447c8872e235f31a7428d4b6aa724a0e *tools/config.R
 eb707c47729803f91d96f2f864caffb7 *tools/config/cleanup.R
 34dc22573149f1b951390e65d5a18518 *tools/config/configure.R
